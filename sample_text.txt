@@ -1,0 +1,10 @@
+Artificial Intelligence (AI) has rapidly transformed various industries by enabling machines to 
+perform tasks that traditionally required human intelligence. From healthcare to finance, 
+AI-powered systems are improving efficiency, accuracy, and decision-making. In healthcare, AI 
+algorithms assist doctors in diagnosing diseases earlier and with greater precision, while in 
+finance, automated trading and fraud detection systems operate at a scale no human could manage. 
+Despite its advantages, AI raises ethical and social concerns, such as job displacement, data 
+privacy, and bias in decision-making. Governments and organizations worldwide are now focusing 
+on creating regulations to ensure responsible AI development and deployment. The challenge lies 
+in balancing innovation with accountability to prevent misuse and ensure AI benefits society as 
+a whole.
